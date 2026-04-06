@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>VitalFlow</title>
+        <link href="css/style.css" rel="stylesheet">
+        <link href="css/mq_responsive.css" rel="stylesheet">
+        <!-- Google Fonts-->
+         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Roboto&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header class="navbar">
+            <nav class="nav">
+                <!-- Logo -->
+                <div class="logo">
+                    <img src="assets/img/VitalFlow.png" alt="Logo VitalFlow">
+                </div>
+                <!-- Boton Hamburguesa -->
+                 <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+                 <!-- Menú -->
+                <ul class="nav-menu">
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+
+            <!-- HERO -->
+            <section class="hero">
+                <div class="hero-text">
+                <h1>Atención médica en línea</h1>
+                <p>Atención con profesionales en salud, desde cualquier lugar.</p>
+                <a href="#contacto" class="boton">Agendar consulta</a>
+            </div>
+            <div class="hero-img">
+                <img src="assets/img/Telemedicina.jpg" alt="Consulta médica"> 
+            </div>
+            </section>
+            <!-- SERVICIOS -->
+
+            <section id="servicios" class="servicios">
+                <h2>Servicios</h2>
+                <div class="grid-servicios">
+                    <div class="card">
+                        <img src="assets/img/Médico.jpg" alt="Cita">
+                        <h3>Consulta virtual</h3>
+                        <p>Habla con médicos certificados desde casa.</p>
+                    </div>
+                    <div class="card">
+                    <img src="assets/img/Diagnóstico IA.jpg" alt="Diagnostico">
+                        <h3>Diagnóstico con IA</h3>
+                        <p>Obtén orientación médica mediante tecnología.</p>
+                    </div>
+                    <div class="card">
+                        <img src="assets/img/Historial médico.jpg" alt="Historial">
+                        <h3>Historial médico</h3>
+                        <p>Guarda, accede y consulta tus registros de salud.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- COMO FUNCIONA -->
+
+            <section class="pasos">
+                <h2>Cómo funciona?</h2>
+                <div class="grid-pasos">
+                    <div class="paso">Crear cuenta en la plataforma</div>
+                    <div class="paso">Agendar una cita médica en linea</div>
+                    <div class="paso">Recibir atención médica virtual</div>
+                </div>
+            </section>
+
+            <!-- BENEFICIOS -->
+
+            <section id="beneficios" class="beneficios">
+                <h2>Beneficios</h2>
+                <div class="flex-beneficios">
+                    <div class="beneficio">Atención 24/7</div>
+                    <div class="beneficio">Médicos certificados</div>
+                    <div class="beneficio">Acceso global</div>
+                </div>
+            </section>
+
+            <!-- TESTIMONIOS-->
+             
+            <section class="testimonios">
+                <h2>Testimonios</h2>
+                <div class="grid-testimonios">
+                    <div class="testimonio">Excelente servicio</div>
+                    <div class="testimonio">Muy eficientes</div>
+                    <div class="testimonio">Lo recomiendo</div>
+                </div>
+            </section>
+
+            <!-- CONTACTO -->
+
+            <section id="contacto" class="contacto">
+                <h2>Contacto</h2>
+                <form class="formulario" onsubmit="mostrarMensaje(event)">
+                    <input type="text" placeholder="Nombre">
+                    <input type="email" placeholder="Correo">
+                    <textarea placeholder="Mensaje"></textarea>
+                    <button type="submit">Enviar</button>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <div class="redes">
+                <img src="assets/img/Facebook.svg" alt="Facebook">
+                <img src="assets/img/Instagram.svg" alt="Instagram">
+                <img src="assets/img/WhatsApp.svg" alt="WhatsApp">
+            </div>
+            <p>© VitalFlow 2026</p>
+        </footer>
+
+        <!-- BOTÓN WHATSAPP -->
+        <a href="https://wa.me/506XXXXXXXX" class="whatsapp" target="_blank">☁️</a>
+
+        <!-- SCRIPT MENÚ -->
+        <script>
+            function toggleMenu(){
+                document.querySelector(".nav-menu").classList.toggle("active");
+            }
+        </script>
+
+        <!-- SCRIPT FORMULARIO -->
+         <script> 
+            function mostrarMensaje (e){
+                e.preventDefault();
+                alert("Formulario enviado correctamente");
+            }
+         </script>
+        
+
+        
+       
+</body>
+</html>

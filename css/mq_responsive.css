@@ -1,0 +1,102 @@
+/*---------TABLET (1024px)-----------*/
+
+@media (max-width:1024px){
+
+
+/*-------- GRID 2 COLUMNAS --------*/
+
+.grid-servicios{
+grid-template-columns:repeat(2,1fr);
+}
+
+.grid-pasos{
+    grid-template-columns: repeat(2,1fr);
+}
+
+.grid-testimonios{
+    grid-template-columns: repeat(2,1fr);
+}
+
+/*-----Hero en columna-----*/
+
+.hero{
+    flex-direction: column;
+    text-align: center;
+}
+
+.hero-text,
+.hero-img{
+    width: 100%;
+}
+
+/*-------Beneficios-------*/
+
+.flex-beneficios{
+    flex-wrap: wrap;
+}
+}
+
+/*------------MOBILE (768px)---------------*/
+
+@media (max-width:768px){
+
+    /*---------GRID 1 COLUMNA-------------*/
+
+    .grid-servicios,
+    .grid-pasos,
+    .grid-testimonios{
+        grid-template-columns: 1fr;
+    }
+
+    /*-----------Beneficios en columna------------*/
+    
+    .flex-beneficios{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /*--------Hero----------*/
+
+    .hero{
+        flex-direction: column;
+        padding: 3rem 5%;
+    }
+
+    .hero-text,
+    .hero-img{
+        width: 100%;
+    }
+
+    /*------------Navbar-----------*/
+
+    .nav{
+        padding: 1rem 5%;
+    }
+
+    /*----------Botón hamburguesa----------*/
+
+    .menu-toggle{
+        display: block;
+    }
+
+    /*----------Menú oculto-------------*/
+
+    .nav-menu{
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        background: #012655;
+        width: 100%;
+        position: absolute;
+        top: 5rem;
+        left: 0;
+        padding: 1rem 0;
+    }
+
+    /*---------Menú activo-----------*/
+
+    .nav-menu.active{
+        display: flex;
+
+    }
+}
